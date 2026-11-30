@@ -41,3 +41,35 @@ ownership structural
 type of account that are a part of equity section
 它影响了所有者权益部分的账户类型
 比如独资企业不会有common stock
+
+balance sheet
+资产负债表
+
+statement of retained earning
+留存收益表
+
+静态表和动态表
+静态表：资产负债表（只有这一个）。记录最终的结果。
+动态表：利润，留存收益，现金流量等。记录过程量。
+动态表的过程量最终要记录到静态表。比如静态表的期末余额=静态表期初余额+动态表盈利-动态表亏损
+
+on account
+赊购，要记应付账款
+
+signs a contract
+签订合同。只是达成了一项未来的交易，并不构成资产变化，所以不需要记录在日记账里
+
+bill
+账单
+
+Unearned Revenues
+预收账款
+
+prepaid expense
+预付账款
+
+accrued revenue
+应计收入
+
+accrued expense
+应计费用
