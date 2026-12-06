@@ -73,3 +73,6 @@ accrued revenue
 
 accrued expense
 应计费用
+
+preferred dividends
+优先股股利
